@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="strip_label">Şarja tak</string>
+    <string name="may_die_now">Her an kapanabilir</string>
+    <string name="charging_ok">Şarj oluyor ✓</string>
+    <string name="minimize">Küçült</string>
+    <string name="ok">Tamam</string>
+
+    <string name="channel_service">Arka plan takibi</string>
+    <string name="channel_countdown">Geri sayım</string>
+    <string name="channel_alert">Geri sayım (kilit ekranı)</string>
+    <string name="service_notification_title">Last Call aktif</string>
+    <string name="service_notification_text">Şarjını sessizce izliyor.</string>
+    <string name="countdown_notification_title">Şarj bitmek üzere</string>
+
+    <string name="onb_welcome_title">Last Call\'a hoş geldin</string>
+    <string name="onb_welcome_text">Şarjın bitmek üzereyken Last Call ekranın altında 60\'tan geriye sayar; böylece şarja takmaya vaktin olur. Çalışması için birkaç izin gerekiyor.</string>
+    <string name="onb_start">Başlayalım</string>
+    <string name="step_notif_title">Bildirim izni</string>
+    <string name="step_notif_text">Geri sayımı kilit ekranında gösterebilmek için gerekli.</string>
+    <string name="step_overlay_title">Diğer uygulamaların üzerinde göster</string>
+    <string name="step_overlay_text">Geri sayım şeridinin her uygulamanın, hatta tam ekran videoların üstünde görünmesini sağlar. Açılan listede Last Call\'u bulup aç.</string>
+    <string name="step_battery_title">Last Call\'u uyutma</string>
+    <string name="step_battery_text">Telefonlar pil tasarrufu için arka plandaki uygulamaları durdurur. Last Call\'un seni uyarabilmesi için çalışmaya devam etmesi lazım. Neredeyse hiç pil harcamaz.</string>
+    <string name="step_battery_samsung">Samsung: Ayrıca uygulama ayarlarında Pil → \"Kısıtlamasız\" seç.</string>
+    <string name="open_app_settings">Uygulama ayarlarını aç</string>
+    <string name="step_fullscreen_title">Ekranı uyandırma</string>
+    <string name="step_fullscreen_text">Geri sayım başladığında ekran kapalıysa Last Call ekranı bir kez açar ve sayacı kilit ekranında gösterir.</string>
+    <string name="grant">İzin ver</string>
+    <string name="next">Devam</string>
+    <string name="skip">Atla</string>
+    <string name="granted">Tamam ✓</string>
+    <string name="onb_done_title">Hazır!</string>
+    <string name="onb_done_text" formatted="false">Şarj %1\'e düşünce seni uyaracağım. Nasıl göründüğünü görmek için testi dene.</string>
+    <string name="finish">Bitir</string>
+
+    <string name="status_active">Aktif, şarjını izliyor</string>
+    <string name="status_off">Kapalı</string>
+    <string name="test">Test et (60 sn)</string>
+    <string name="test_hint">Gerçek geri sayımı titreşimle gösterir, şarjdayken bile.</string>
+    <string name="stop_test">Testi durdur</string>
+    <string name="section_permissions">İzinler</string>
+    <string name="fix">Düzelt</string>
+    <string name="all_permissions_ok">Tüm izinler tamam ✓</string>
+    <string name="section_trigger">Ne zaman başlasın</string>
+    <string name="trigger_level">Şu şarj seviyesinde başla</string>
+    <string name="smart_estimate">Akıllı tahmin</string>
+    <string name="smart_estimate_hint">Şarjın ne kadar hızlı düştüğünü öğrenir, kapanmadan yaklaşık 1 dakika önce başlar.</string>
+    <string name="section_vibration">Titreşim</string>
+    <string name="vibration_enabled">Titreşim</string>
+    <string name="vibrate_screen_on">Ekran açıkken: her</string>
+    <string name="vibrate_screen_off">Ekran kapalıyken (cepte): her</string>
+    <string name="seconds_short">%d sn</string>
+    <string name="section_quiet">Gece saatleri</string>
+    <string name="quiet_enabled">Gece titreşim yok</string>
+    <string name="quiet_hint">Şerit yine görünür ama titreşmez ve ekranı uyandırmaz.</string>
+    <string name="quiet_from">Başlangıç</string>
+    <string name="quiet_to">Bitiş</string>
+    <string name="section_display">Görünüm</string>
+    <string name="show_fullscreen">Tam ekran video ve oyunlarda göster</string>
+    <string name="section_language">Dil</string>
+    <string name="lang_system">Sistem</string>
+    <string name="section_about">Hakkında</string>
+    <string name="version">Sürüm %s</string>
+    <string name="privacy">İnternet izni yok, hiçbir veri gönderilmez.</string>
+    <string name="overlay_needed">\"Diğer uygulamaların üzerinde göster\" izni olmadan geri sayım şeridi görünemez.</string>
+</resources>

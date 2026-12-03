@@ -1,0 +1,26 @@
+{
+  "problemMatcher": [
+    {
+      "owner": "kotlin",
+      "pattern": [
+        {
+          "regexp": "^e: file://(.+?):(\\d+):(\\d+) (.*)$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "message": 4
+        }
+      ]
+    },
+    {
+      "owner": "aapt",
+      "pattern": [
+        {
+          "regexp": "^(?:ERROR:|.*error:)\\s*(.*?):?\\s*(AAPT: error: .*)$",
+          "file": 1,
+          "message": 2
+        }
+      ]
+    }
+  ]
+}

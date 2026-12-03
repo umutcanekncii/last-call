@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="strip_label">Ladegerät anschließen</string>
+    <string name="may_die_now">Kann jeden Moment ausgehen</string>
+    <string name="charging_ok">Lädt ✓</string>
+    <string name="minimize">Minimieren</string>
+    <string name="ok">OK</string>
+
+    <string name="channel_service">Hintergrundüberwachung</string>
+    <string name="channel_countdown">Countdown</string>
+    <string name="channel_alert">Countdown (Sperrbildschirm)</string>
+    <string name="service_notification_title">Last Call ist aktiv</string>
+    <string name="service_notification_text">Überwacht leise deinen Akku.</string>
+    <string name="countdown_notification_title">Akku fast leer</string>
+
+    <string name="onb_welcome_title">Willkommen bei Last Call</string>
+    <string name="onb_welcome_text">Wenn dein Akku fast leer ist, zählt Last Call unten auf dem Bildschirm von 60 herunter, damit du noch Zeit zum Anschließen hast. Dafür braucht die App ein paar Berechtigungen.</string>
+    <string name="onb_start">Los geht\'s</string>
+    <string name="step_notif_title">Benachrichtigungen</string>
+    <string name="step_notif_text">Nötig, um den Countdown auf dem Sperrbildschirm zu zeigen.</string>
+    <string name="step_overlay_title">Über anderen Apps anzeigen</string>
+    <string name="step_overlay_text">Damit die Countdown-Leiste über jeder App erscheint, auch bei Vollbildvideos. Suche Last Call in der Liste und aktiviere es.</string>
+    <string name="step_battery_title">Last Call nicht einschlafen lassen</string>
+    <string name="step_battery_text">Handys stoppen Apps im Hintergrund, um Akku zu sparen. Last Call muss weiterlaufen, um dich zu warnen. Es verbraucht fast keinen Akku.</string>
+    <string name="step_battery_samsung">Samsung: Öffne zusätzlich die App-Einstellungen → Akku → „Nicht eingeschränkt“.</string>
+    <string name="open_app_settings">App-Einstellungen öffnen</string>
+    <string name="step_fullscreen_title">Bildschirm aufwecken</string>
+    <string name="step_fullscreen_text">Ist der Bildschirm beim Start des Countdowns aus, schaltet Last Call ihn einmal ein und zeigt den Countdown auf dem Sperrbildschirm.</string>
+    <string name="grant">Erlauben</string>
+    <string name="next">Weiter</string>
+    <string name="skip">Überspringen</string>
+    <string name="granted">Erledigt ✓</string>
+    <string name="onb_done_title">Fertig!</string>
+    <string name="onb_done_text" formatted="false">Wenn dein Akku auf 1 % fällt, warne ich dich. Probier den Test aus, um zu sehen, wie es aussieht.</string>
+    <string name="finish">Fertig</string>
+
+    <string name="status_active">Aktiv, überwacht deinen Akku</string>
+    <string name="status_off">Aus</string>
+    <string name="test">Testen (60 s)</string>
+    <string name="test_hint">Zeigt den echten Countdown mit Vibration, auch beim Laden.</string>
+    <string name="stop_test">Test stoppen</string>
+    <string name="section_permissions">Berechtigungen</string>
+    <string name="fix">Beheben</string>
+    <string name="all_permissions_ok">Alle Berechtigungen erteilt ✓</string>
+    <string name="section_trigger">Wann starten</string>
+    <string name="trigger_level">Bei Akkustand starten</string>
+    <string name="smart_estimate">Intelligente Schätzung</string>
+    <string name="smart_estimate_hint">Lernt, wie schnell dein Akku sinkt, und startet etwa 1 Minute bevor er ausgeht.</string>
+    <string name="section_vibration">Vibration</string>
+    <string name="vibration_enabled">Vibrieren</string>
+    <string name="vibrate_screen_on">Bildschirm an: alle</string>
+    <string name="vibrate_screen_off">Bildschirm aus (in der Tasche): alle</string>
+    <string name="seconds_short">%d s</string>
+    <string name="section_quiet">Nachtruhe</string>
+    <string name="quiet_enabled">Nachts keine Vibration</string>
+    <string name="quiet_hint">Die Leiste erscheint trotzdem, aber ohne Vibration und ohne den Bildschirm aufzuwecken.</string>
+    <string name="quiet_from">Von</string>
+    <string name="quiet_to">Bis</string>
+    <string name="section_display">Anzeige</string>
+    <string name="show_fullscreen">Über Vollbildvideos und Spielen anzeigen</string>
+    <string name="section_language">Sprache</string>
+    <string name="lang_system">System</string>
+    <string name="section_about">Info</string>
+    <string name="version">Version %s</string>
+    <string name="privacy">Keine Internetberechtigung. Es werden keine Daten gesendet.</string>
+    <string name="overlay_needed">Ohne „Über anderen Apps anzeigen“ kann die Countdown-Leiste nicht erscheinen.</string>
+</resources>

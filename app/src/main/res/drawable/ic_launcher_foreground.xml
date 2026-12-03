@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Last Call icon foreground: battery outline with "60". Source: design/ic_launcher_foreground.svg -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M45,33 H63 A6,6 0 0 1 69,39 V73 A6,6 0 0 1 63,79 H45 A6,6 0 0 1 39,73 V39 A6,6 0 0 1 45,33 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M51.8,46.3 Q45,46.6 44.5,55.5"
+        android:strokeWidth="2.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M44.5,55.5 A4,4 0 1 0 52.5,55.5 A4,4 0 1 0 44.5,55.5 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M59.5,45.5 A4,4 0 0 1 63.5,49.5 V55.5 A4,4 0 0 1 59.5,59.5 A4,4 0 0 1 55.5,55.5 V49.5 A4,4 0 0 1 59.5,45.5 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48.5,27.5 H59.5 A1.5,1.5 0 0 1 61,29 V31.5 H47 V29 A1.5,1.5 0 0 1 48.5,27.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45.2,71 H62.8 A1.2,1.2 0 0 1 64,72.2 V73.8 A1.2,1.2 0 0 1 62.8,75 H45.2 A1.2,1.2 0 0 1 44,73.8 V72.2 A1.2,1.2 0 0 1 45.2,71 Z" />
+</vector>
