@@ -32,7 +32,7 @@ Tüm detaylar: [SPEC.md](SPEC.md)
 APK'yı GitHub Actions otomatik üretir:
 
 - `main` dalına her gönderimde → **Actions** sekmesinde indirilebilir APK.
-- `v1.0.0` gibi bir etiket atılınca → imzalı APK **Releases** sayfasına eklenir.
+- Her gönderimde `version.txt` içindeki sürüm (ör. `0.1.0`) **Releases** sayfasında yayınlanır. Yeni sürüm için bu dosyadaki numarayı artır.
 
 Kalıcı imza anahtarı için repo ayarlarında şu GitHub Secrets tanımlanmalı:
 `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`.

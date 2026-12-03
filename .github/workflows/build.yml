@@ -3,7 +3,6 @@ name: Build APK
 on:
   push:
     branches: [main]
-    tags: ['v*']
   pull_request:
   workflow_dispatch:
 
@@ -46,8 +45,8 @@ jobs:
 
       - name: Name the APK
         run: |
-          VERSION=$(echo "$GITHUB_REF_NAME" | sed -n 's/^v//p')
-          if [ -z "$VERSION" ]; then VERSION="dev-$GITHUB_RUN_NUMBER"; fi
+          VERSION=$(tr -d '[:space:]' < version.txt)
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           mkdir -p out
           cp app/build/outputs/apk/release/app-release.apk "out/LastCall-$VERSION.apk"
           ls -la out
@@ -57,8 +56,15 @@ jobs:
           name: LastCall-apk
           path: out/*.apk
 
+      # Every push to main publishes (or updates) the release for the version in version.txt.
+      # To ship a new version: change version.txt.
       - name: Publish release
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: v${{ env.VERSION }}
+          name: Last Call ${{ env.VERSION }}
+          target_commitish: ${{ github.sha }}
           files: out/*.apk
+          body: |
+            APK'yı telefona indir ve dokunarak kur. Ayrıntılar README'de.

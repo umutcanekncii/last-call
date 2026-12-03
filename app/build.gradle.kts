@@ -4,11 +4,8 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
-// Version comes from the git tag on CI (v1.2.3 -> 1.2.3) and the run number.
-val ciVersionName: String = System.getenv("GITHUB_REF_NAME")
-    ?.takeIf { it.startsWith("v") }
-    ?.removePrefix("v")
-    ?: "0.0.0-dev"
+// Version name lives in version.txt at the repo root; version code is the CI run number.
+val ciVersionName: String = rootProject.file("version.txt").readText().trim()
 val ciVersionCode: Int = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
 
 android {
